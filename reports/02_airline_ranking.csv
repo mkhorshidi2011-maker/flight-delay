@@ -1,0 +1,33 @@
+origin,airline,flights,delayed_pct,worst_rank
+EWR,ExpressJet Airlines Inc.,41775,31.1,1
+EWR,Southwest Airlines Co.,6083,27.3,2
+EWR,Envoy Air,2108,26.8,3
+EWR,United Air Lines Inc.,45652,22.0,4
+EWR,JetBlue Airways,6483,21.0,5
+EWR,Delta Air Lines Inc.,4303,17.5,6
+EWR,American Airlines Inc.,3388,17.0,7
+EWR,Virgin America,1556,16.3,8
+EWR,Endeavor Air Inc.,1200,14.0,9
+EWR,Alaska Airlines Inc.,712,13.2,10
+EWR,US Airways Inc.,4330,11.1,11
+JFK,Endeavor Air Inc.,13844,27.7,1
+JFK,ExpressJet Airlines Inc.,1326,25.3,2
+JFK,JetBlue Airways,41761,23.0,3
+JFK,Envoy Air,6866,22.5,4
+JFK,Virgin America,3575,17.9,5
+JFK,American Airlines Inc.,13642,17.2,6
+JFK,Delta Air Lines Inc.,20601,15.9,7
+JFK,United Air Lines Inc.,4490,14.8,8
+JFK,US Airways Inc.,2969,12.5,9
+LGA,Mesa Airlines Inc.,545,28.6,1
+LGA,ExpressJet Airlines Inc.,8255,28.2,2
+LGA,Frontier Airlines Inc.,682,28.2,3
+LGA,AirTran Airways Corporation,3187,26.7,4
+LGA,Southwest Airlines Co.,6000,26.5,5
+LGA,JetBlue Airways,5925,23.2,6
+LGA,Envoy Air,16189,19.8,7
+LGA,Endeavor Air Inc.,2372,19.6,8
+LGA,United Air Lines Inc.,7837,18.9,9
+LGA,Delta Air Lines Inc.,22857,16.5,10
+LGA,American Airlines Inc.,15063,14.6,11
+LGA,US Airways Inc.,12574,12.5,12

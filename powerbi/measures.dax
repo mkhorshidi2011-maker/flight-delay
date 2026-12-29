@@ -1,0 +1,9 @@
+Flights = COUNTROWS ( fact_flights )
+
+Flown Flights = CALCULATE ( [Flights], fact_flights[cancelled] = 0 )
+
+Delayed % = AVERAGE ( fact_flights[delayed] )
+
+Avg Departure Delay = AVERAGE ( fact_flights[dep_delay] )
+
+Cancelled Flights = SUM ( fact_flights[cancelled] )
